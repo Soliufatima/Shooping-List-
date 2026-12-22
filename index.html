@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Shopping List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Shopping List 🛒</h1>
+
+        <!-- INPUT SECTION -->
+        <form id="shoppingForm">
+
+            <input
+                type="text"
+                id="itemInput"
+                placeholder="Enter shopping item"
+            >
+
+            <button type="submit" id="addBtn">
+                Add Item
+            </button>
+
+        </form>
+
+        <!-- SEARCH SECTION -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search shopping items..."
+            class="search-input"
+        >
+
+        <!-- ITEM COUNTER -->
+        <p id="itemCount">Total items: 0</p>
+
+        <!-- SHOPPING LIST -->
+        <ul id="shoppingList"></ul>
+
+        <!-- CLEAR BUTTON -->
+        <button id="clearBtn" class="clear-btn">
+            Clear All
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
